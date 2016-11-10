@@ -1,0 +1,1 @@
+cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'
