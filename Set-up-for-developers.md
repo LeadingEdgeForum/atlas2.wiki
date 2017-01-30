@@ -15,7 +15,7 @@
 Install it and make it running.
 
 ## Google - optional
-Stormpath offers an out-of-the-box integration with social providers. The code has currently support for Google enabled, so if you want to enable it, too, follow [this link](https://docs.stormpath.com/rest/product-guide/latest/auth_n.html#how-social-authentication-works).
+Stormpath offers an out-of-the-box integration with social providers. The code has currently support for Google enabled, so if you want to enable it, too, follow [this link](https://docs.stormpath.com/rest/product-guide/latest/auth_n.html#how-social-authentication-works). Note, that due to the limitation of stormpath, it is not possible to have this configured locally and on the server.
 
 #Steps
 
@@ -25,3 +25,5 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
 
      * `src-server/log.js` - basic logging configuration. For howto look at <https://www.npmjs.com/package/log4js>
      * `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point.
+
+* Set up google api & secret. Once you have obtained Google key and secret, you need to create a cloud foundry user service that will guard thois data. Atlas2 will bind to this service when needed. `cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'`
