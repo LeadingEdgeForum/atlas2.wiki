@@ -24,11 +24,23 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
 * Configure the databse
      `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point. If you want to run the tool in Bluemix, you have to configure a mongodb service and give it name `mongodb-atlas2main`. Thanks to Cloud Foundry architecture, the tool will retrieve the connection details itself.
 
-* Configure Stormpath
-    Stormpath is responsible for managing stormpath. The tool will use a service named `atlas2-stormpath-credentials`, so you need to create one
+* Configure Stormpath - it is responsible for managing users. 
 
-    `cf cups atlas2-stormpath-credentials -p '{ "credentials": { "apiKey.id": "KEY_ID", "apiKey.secret": "SECRET", "href": "URL_TO_APP" }}'`.
+    * On Cloud Foundry, the tool will use a service named `atlas2-stormpath-credentials`, so you need to create one
 
-    The app will retrieve the service and use discovered credentials.
+        `cf cups atlas2-stormpath-credentials -p '{ "credentials": { "apiKey.id": "KEY_ID", "apiKey.secret": "SECRET", "href": "URL_TO_APP" }}'`.
+
+        The app will retrieve the service and use discovered credentials.
+
+    * Alternatively, you may set up following environmental variables.
+        
+        * `WM_STORMPATH_APPLICATION`
+        * `WM_STORMPATH_API_KEY_ID`
+        * `WM_STORMPATH_API_KEY_SECRET`
+    
+    * Tests require separate auth. Proper authentication is not yet supported, so it is necessary to rely on developer keys. Be careful not to leak it.
+        * `WM_STORMPATH_TEST_ACCOUNT1_KEY`
+        * `WM_STORMPATH_TEST_ACCOUNT1_SECRET`
+
 
 * Set up google api & secret. Once you have obtained Google key and secret, you need to create a cloud foundry user service that will guard thois data. Atlas2 will bind to this service when needed. `cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'`
