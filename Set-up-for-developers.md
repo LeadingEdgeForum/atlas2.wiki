@@ -1,0 +1,27 @@
+# Prerequisities
+
+## Bluemix
+
+[Bluemix](https://www.ibm.com/cloud-computing/bluemix/) is  a Cloud Foundry based, run and managed by IBM, PaaS. It offers decent features and reasonable free quota, and what's more - it looks like the platform of the future. Once you sign-up, install command line tools, and we are ready to go.
+
+## Stormpath
+
+[Stormpath](https://stormpath.com/) is user management delivered as a service. There is no point in reinventing the wheel, so we use the external, ready to use service.
+
+## MongoDB
+
+[MongoDB](https://www.mongodb.com/) is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemas.
+
+Install it and make it running.
+
+## Google - optional
+Stormpath offers an out-of-the-box integration with social providers. The code has currently support for Google enabled, so if you want to enable it, too, follow [this link](https://docs.stormpath.com/rest/product-guide/latest/auth_n.html#how-social-authentication-works).
+
+#Steps
+
+* `git clone https://github.com/cdaniel/atlas2.git`
+* `cd atlas2`
+* Configure the tool
+
+     * `src-server/log.js` - basic logging configuration. For howto look at <https://www.npmjs.com/package/log4js>
+     * `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point.
