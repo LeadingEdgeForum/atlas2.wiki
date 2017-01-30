@@ -24,6 +24,6 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
 * Configure the tool
 
      * `src-server/log.js` - basic logging configuration. For howto look at <https://www.npmjs.com/package/log4js>
-     * `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point.
+     * `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point. If you want to run the tool in Bluemix, you have to configure a mongodb service and give it name `mongodb-atlas2main`. Thanks to Cloud Foundry architecture, the tool will retrieve the connection details itself.
 
 * Set up google api & secret. Once you have obtained Google key and secret, you need to create a cloud foundry user service that will guard thois data. Atlas2 will bind to this service when needed. `cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'`
