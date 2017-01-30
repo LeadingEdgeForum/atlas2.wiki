@@ -45,3 +45,5 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
 * Run tests (locally) `npm install && webpack -p && npm test`
 
 * Set up google api & secret. Once you have obtained Google key and secret, you need to create a cloud foundry user service that will guard thois data. Atlas2 will bind to this service when needed. `cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'`
+
+* If node will discover the `PRODUCTION` flag, it will redirect all the trafic to the https. 
