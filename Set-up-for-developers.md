@@ -50,4 +50,5 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
     * <https://www.ibm.com/blogs/bluemix/2014/09/ssl-certificates-bluemix-custom-domains/>
     * <https://www.ibm.com/blogs/bluemix/2016/08/securing-custom-domains-lets-encrypt/>
 
-* Deploy. If the `PRODUCTION` flag is present on the target environment, the tool will use pre-built ui javascript code. You need to build it before deployment by calling `webpack -p`.
+* Deploy. If the `PRODUCTION` flag is present on the target environment, the tool will use pre-built ui javascript code. You need to build it before deployment by calling `webpack -p`. Deploy by invoking `cf push`.
+
