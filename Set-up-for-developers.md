@@ -46,4 +46,8 @@ Stormpath offers an out-of-the-box integration with social providers. The code h
 
 * Set up google api & secret. Once you have obtained Google key and secret, you need to create a cloud foundry user service that will guard thois data. Atlas2 will bind to this service when needed. `cf cups google-social-keys -p '{"key":"KEYHERE", "secret":"SECRETHERE"}'`
 
-* If node will discover the `PRODUCTION` flag, it will redirect all the trafic to the https. 
+* If node will discover the `PRODUCTION` flag, it will redirect all the trafic to the https. You may use those links to obtain a free ssl certificate:
+    * <https://www.ibm.com/blogs/bluemix/2014/09/ssl-certificates-bluemix-custom-domains/>
+    * <https://www.ibm.com/blogs/bluemix/2016/08/securing-custom-domains-lets-encrypt/>
+
+* Deploy. If the `PRODUCTION` flag is present on the target environment, the tool will use pre-built ui javascript code. You need to build it before deployment by calling `webpack -p`.
