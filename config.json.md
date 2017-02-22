@@ -29,7 +29,7 @@ Passport delegates user verification to stormpath. No user management.
         }
     }
 
-### Stormpath via google
+### Google via Passport
 
     {
         "userProvider" : {
