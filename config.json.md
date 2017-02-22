@@ -36,7 +36,7 @@ Passport delegates user verification to stormpath. No user management.
         "type" : "passport",
         "strategy" : "google",
         "clientID" : "465155999503-lfdoopp43thr6q2rl2i8u0kmjst6crv3.apps.googleusercontent.com",
-        "clientSecret" : "36v2e6JNLjPax7vmx3xhvwzb",
+        "clientSecret" : "",
         "callbackURL" : "http://localhost:6001/auth/google/callback"
     }
 }
