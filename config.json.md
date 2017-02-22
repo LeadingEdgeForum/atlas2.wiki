@@ -43,6 +43,7 @@ Passport delegates user verification to stormpath. No user management.
 
 
 ### LDAP via Passport
+This format https://github.com/vesse/passport-ldapauth is used.
     {
         "userProvider": {
         "type": "passport",
