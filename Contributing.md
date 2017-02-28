@@ -17,3 +17,5 @@ There is a number of things that you could do, at any time:
 - [ ] React tests - UI layer needs to get proper tests, too. Any coverage is good for start.
 - [ ] Model tests - currently, only API is tested. It would be good to have tests covering model directly.
 - [ ] Code improvements. Refactorings. etc.
+- [ ] [npm distribution package](https://github.com/cdaniel/atlas2/issues/36)
+- [ ] [docker distribution package](https://github.com/cdaniel/atlas2/issues/35)
