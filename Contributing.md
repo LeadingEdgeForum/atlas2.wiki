@@ -11,7 +11,7 @@ A series of screenshots showing how to register/login and create a map would be 
 The tool can be run behind your paywall, and supports a number of authentication mechanisms. Field testers are more than welcome.
 
 # Code improvements
-There is a number of things that you could do.
+There is a number of things that you could do, at any time:
 
 - [ ] Selenium tests - it would be good to have some kind of scenario verification that could test a number of steps pretending to be a real user.
 - [ ] React tests - UI layer needs to get proper tests, too. Any coverage is good for start.
