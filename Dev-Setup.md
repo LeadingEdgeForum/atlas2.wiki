@@ -19,7 +19,6 @@ Install it and make it running.
 * `npm install`
 * Configure the databse
      `src-server/mongodb-helper.js` - Look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. 
-
 * Configure preferred authentication mechanism as described [here](https://github.com/cdaniel/atlas2/wiki/User-management)
 * Run tests `npm test`. Note that tests require specific authentication mechanism (anonymous).
 * Start the tool `npm start`. The tool will listen on http://localhost:6002/
