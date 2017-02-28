@@ -20,7 +20,7 @@ Install it and make it running.
 * Configure the databse
      `src-server/mongodb-helper.js` - there are two options here. First, look at the line that contains `connectionURL = 'mongodb://localhost:27017/atlas2';`. This is a fallback mechanism, useful for developers. If you got the mongodb running on your local machine, you are most probably good to go with this point. If you want to run the tool in Bluemix, you have to configure a mongodb service and give it name `mongodb-atlas2main`. Thanks to Cloud Foundry architecture, the tool will retrieve the connection details itself.
 
-* Configure preferred authentication mechanism as described in https://github.com/cdaniel/atlas2/wiki/config.json
+* Configure preferred authentication mechanism as described [here](https://github.com/cdaniel/atlas2/wiki/User-management)
 * Run tests `npm test`. Note that tests require specific authentication mechanism (anonymous).
 * Start the tool `npm start`. The tool will listen on http://localhost:6002/
 
