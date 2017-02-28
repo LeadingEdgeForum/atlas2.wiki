@@ -22,6 +22,6 @@ Install it and make it running.
 
 * Configure preferred authentication mechanism as described in https://github.com/cdaniel/atlas2/wiki/config.json
 * Run tests `npm test`. Note that tests require specific authentication mechanism (anonymous).
-* Start the tool `npm start`
+* Start the tool `npm start`. The tool will listen on http://localhost:6002/
 
 
