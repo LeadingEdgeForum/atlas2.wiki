@@ -4,7 +4,7 @@ Maps say that building mature services inhouse is a bad practice, so Atlas2 uses
 
 To configure Auth0, you have to:
 * Have an Auth0 account
-* Create new SPA client at Auth0
+* Create new SPA client at Auth0. Don't forget to configure it (i.e. set allowed callback url).
 * Put `domain` as `issuer` and `Client ID` as `audience` into config.json:
 
 ```
