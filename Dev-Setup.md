@@ -1,5 +1,8 @@
 # Prerequisities
 
+## x86 or x86_64 architecture
+The tool uses [phantomjs-prebuilt](https://www.npmjs.com/package/phantomjs-prebuilt#im-using-an-unsupported-version-of-linux-or-an-arm-processor-i-get-errors-about-unexpected-platform-or-architecture-what-do-i-do) to render png version of map on the server. This library, however, is available only for common OS / processor configurations. The tool will not work on ARM machines.
+
 ## [Node.js](https://nodejs.org/en/) v >= 6.7.0
 Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
 
