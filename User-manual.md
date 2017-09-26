@@ -50,9 +50,9 @@ The `Diff` button has a bit more spectacular results - it compares the map with 
 * modified nodes are yellow, and, if their evolution was changed, their old perception is shown
 * deleted nodes are marked red.
 
-** Note that after component is deleted and readded with the same name,
-it is considered to be a _new_ one, not a _modified_ one. **
+**Note that after component is deleted and readded with the same name,**
+**it is considered to be a _new_ one, not a _modified_ one.**
 
-** Note that the scenario list tab shows only scenarios starting with the current one **
+**Note that the scenario list tab shows only scenarios starting with the current one**
 It means that once you mark certain scenario as current, past scenarios belong to the past.
 The data is stored, but difficult to access. This will be changed in the future.
