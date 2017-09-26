@@ -17,11 +17,11 @@ The tool happens to support it, too.
 [[https://github.com/cdaniel/atlas2/wiki/img/scenariobar.png]]
 
 Above your maps list, there are tabs, and a little `cog` menu.
-One of the tabs has the lightning symbol, which is used to highlight
-that this particular scenario is considered to be the active one.
+One of the tabs has the lightning symbol ([[https://github.com/cdaniel/atlas2/wiki/img/scenariocurrent.png]]), which is used to highlight
+that this particular scenario is considered to be the _active_ one.
 'Active' means that it is what we consider to be 'now',
 the description of an existing situation.
-[[https://github.com/cdaniel/atlas2/wiki/img/scenariocurrent.png]]
+
 
 Using the `cog` menu, it is possible to clone or edit an existing,
 active scenario (sometimes called 'variant');
